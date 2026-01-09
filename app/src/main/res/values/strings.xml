@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">APT_BLE_APP_1</string>
+    <string name="action_settings">Settings</string>
+    <string name="messages_received">Rx:</string>
+    <string name="publish_to_topic">Publish to topic</string>
+    <string name="publish">Publish</string>
+    <string name="subscribe">Subscribe</string>
+    <string name="subscribe_to_topic">Subscribe to topic</string>
+    <string name="message_payload">Message payload</string>
+    <string name="heading_msg_payload"><u>Received Message payloads</u></string>
+    <string name="Welcome"><u>Welcome</u></string>
+    <string name="ConnecttoDevice"><u>Connect to Device</u></string>
+    <string name="connected_to_device">Connected to device</string>
+    <string name="topic_error">Topic cannot be empty!</string>
+    <string name="message_published">Message published to topic: %1$s</string>
+
+
+</resources>

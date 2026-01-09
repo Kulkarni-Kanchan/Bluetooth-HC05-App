@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".mqtt.ActivityMqtt"
+    tools:ignore="MissingClass">
+
+    <!-- AppBar Layout -->
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:theme="@style/AppTheme.AppBarOverlay">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorPrimary"
+            app:popupTheme="@style/AppTheme.PopupOverlay" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <!-- Content Layout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="8dp"
+        tools:context=".MainActivity">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_horizontal"
+            android:padding="8dp">
+
+            <TextView
+                android:id="@+id/headingMsgPayload"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/heading_msg_payload"
+                android:layout_marginEnd="16dp" />
+
+            <TextView
+                android:id="@+id/headingNumRxMsgs"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/messages_received"
+                android:layout_marginEnd="8dp" />
+
+            <TextView
+                android:id="@+id/textViewNumMsgs"
+                android:layout_width="24dp"
+                android:layout_height="18dp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textViewMsgPayload"
+            android:layout_width="322dp"
+            android:layout_height="345dp"
+            android:gravity="bottom"
+            android:scrollbars="vertical"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id="@+id/editTextMsgPayload"
+            android:layout_width="154dp"
+            android:layout_height="48dp"
+            android:gravity="bottom"
+            android:hint="@string/message_payload"
+            android:imeOptions="actionDone"
+            android:inputType="textMultiLine"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp"
+            android:maxLines="5"/>
+
+        <!--        <EditText-->
+        <!--            android:id="@+id/editTextSubTopic"-->
+        <!--            android:layout_width="154dp"-->
+        <!--            android:layout_height="48dp"-->
+        <!--            android:gravity="bottom"-->
+        <!--            android:hint="@string/subscribe_to_topic"-->
+        <!--            android:imeOptions="actionDone"-->
+        <!--            android:inputType="textUri"-->
+        <!--            android:layout_gravity="center_horizontal"-->
+        <!--            android:layout_marginTop="8dp" />-->
+
+        <EditText
+            android:id="@+id/editTextPubTopic"
+            android:layout_width="154dp"
+            android:layout_height="48dp"
+            android:gravity="bottom"
+            android:hint="@string/publish_to_topic"
+            android:imeOptions="actionDone"
+            android:inputType="textUri"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnPub"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/publish"
+            android:textSize="15sp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp" />
+
+        <!--        <Button-->
+        <!--            android:id="@+id/btnSub"-->
+        <!--            android:layout_width="wrap_content"-->
+        <!--            android:layout_height="wrap_content"-->
+        <!--            android:text="@string/subscribe"-->
+        <!--            android:textSize="15sp"-->
+        <!--            android:layout_gravity="center_horizontal"-->
+        <!--            android:layout_marginTop="8dp" />-->
+
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
